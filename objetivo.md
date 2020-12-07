@@ -1,0 +1,2 @@
+•	Objetivo
+En este proyecto se realizara una implementación de un procesador mips de 32 bits llevado a cabo en la codificación de lenguaje verilog, poniendo en prueba todos los conocimientos adquiridos en el curso de seminario de arquitectura de computadoras. Complementando nuestros  conocimientos con los integrantes del 
